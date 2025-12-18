@@ -1,0 +1,86 @@
+# Python cache/bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Native extensions
+*.so
+
+# Virtual environments
+.venv/
+env/
+venv/
+ENV/
+.Python
+
+# Build & packaging artifacts
+build/
+dist/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyTorch / checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Data-heavy files (keep samples elsewhere)
+data/
+outputs/
+logs/
+*.csv
+*.tsv
+*.parquet
+*.npy
+*.npz
+*.h5
+*.pkl
+*.pickle
+*.jsonl
+
+# Generated figures/reports
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.tif
+*.tiff
+*.pdf
+*.svg
+*.html
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# IDE / editor settings
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Keep skeletons
+!data/**/.gitkeep
+!outputs/**/.gitkeep
+!logs/**/.gitkeep
