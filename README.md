@@ -41,6 +41,7 @@ setx OPENAI_API_KEY "your-key"
 ## Data & Configuration
 - `config/city_config.py` centralizes city metadata, scaling factors, and scenario parameters.
 - Each city directory stores adjacency data (`adj_matrix.npy`), node/external features, and flow series (daily peak, monthly averages, yearly totals, etc.).
+- Raw datasets are hosted externally to keep the repo lightweight; download the latest bundles from [Google Drive](https://drive.google.com/drive/folders/1g5zKz38a5uYoCpjax7tzlHOtj5SSeXpK?usp=drive_link) and drop the city folders under `data/<City>/` following the structure described above.
 
 ## Models & Training
 - Dual-stream spatiotemporal Transformer with normal-period learning.
